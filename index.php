@@ -25,14 +25,14 @@
         <?php
         $someVar = '3131';
         $someString = 'asdf';
-
+        
         ?>
 
 
-              <p>$someVar = '3131' as you see $someVar+31 = <?php echo $someVar + 31 ?> <p> $someString . 31 = <?php echo $someString . 3131 ?> </p>
+        <p> $someVar = '3131' as you see $someVar+31 = <?php echo $someVar+31 ?> <p> $someString . 31 = <?php echo $someString . 3131 ?> </p>
         <p>someString ." " . 31 =
             <?php echo $someString ." " . 3131 ?>
-           </p>
+        </p>
        </div>
 
        <div class="ifelse">
@@ -40,13 +40,14 @@
        
         <h3> have you read this book</h3>
 
-        <?php
+        <?php 
             $name = "~some book name";
-        $read = false;
-        if ($read) {
-            $message = "have you read this book $name";
-        } else {
-            $message = "you should read this book $name";
+            $read = false;
+        if ($read){
+             $message= "have you read this book $name";
+        } 
+        else {
+            $message= "you should read this book $name";
         }
         ?> 
 
@@ -61,8 +62,8 @@
         
         <h1>Reccomended books</h1>
         <ul>
-            <?php
-            foreach ($books as $book) {
+            <?php 
+            foreach ($books as $book ) {
                 echo "<li>$book</li>";
             }
         ?>
@@ -76,7 +77,7 @@
 
         <div class="assoc-array">
         <p>associative arrays</p>
-     <?php
+      <?php
         $myFavBooks = [ [
             "philosophy" => "the republic",
             "science" => "a brief history of time",
@@ -92,11 +93,10 @@
             "fiction" => "fahrenheit 451"
         ]];
         ?>
-
         <h2> My favorite books by category </h2>
         <ul> 
-            <?php
-               foreach ($myFavBooks as $book) : ?> 
+            <?php 
+            foreach ($myFavBooks as $book ) : ?> 
                <li>
                 Science: <?= $book["science"] ?>,
                 Philosophy: <?= $book["philosophy"] ?>,
